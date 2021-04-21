@@ -15,6 +15,7 @@ Krizhan Wesley, 31896839, git: krizhanw
 
 
 ### DIAGRAMAS DE ATIVIDADE
+Disponível em breve!
 
 ### DIAGRAMAS DE CLASSES
 ![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20e%20Classes%20-%20DS.jpg)
