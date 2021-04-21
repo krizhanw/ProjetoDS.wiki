@@ -1,4 +1,4 @@
-# INTEGRANTES
+
 
 ### CONTEXTO DO PROJETO - LIVRABOOK
 LivraBook - Este projeto é um sistema de vendas de livros. A ideia principal é que as livrarias utilizem desse ambiente e-commerce para facilitar e ganhar alcance no negócio de vendas. Nós prezamos por qualidade, assertividade e facilidade para a área de vendas das livrarias.
@@ -6,6 +6,8 @@ LivraBook - Este projeto é um sistema de vendas de livros. A ideia principal é
 O projeto LivraBook consiste na criação de um sistema que seja utilizado por livrarias de pequeno, médio e grande porte. Dessa forma, teremos inúmeras variedades de livros e seus  complementos para que ao final o cliente possa utilizar o sistema para que tenha uma velocidade maior para compra de livros semelhante ao que acontece hoje com as comidas em plataformas de delivery, aliando também a versatilidade, a segurança, o conforto e inúmeros outros positivos, tanto para o cliente, para com a livraria.
 
 Em síntese, nosso papel é entregar um trabalho de qualidade que possa ser reconhecido como um grande desenlace entre a tecnologia e as livrarias.
+
+### INTEGRANTES
 
 Arthur Ruman, 31744311, git: ArthurRuman
 
