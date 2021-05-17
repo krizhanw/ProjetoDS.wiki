@@ -24,7 +24,7 @@ Disponível em breve!
 ![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Estado.jpeg)
 
 ### DIAGRAMA DE CASOS DE USO
-
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Caso%20de%20Uso.jpg)
 
 ### WIREFRAME
 ![](https://github.com/krizhanw/ProjetoDS/blob/main/Wireframe%20DS%20II.png)
