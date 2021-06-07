@@ -14,10 +14,14 @@ Arthur Ruman, 31744311, git: ArthurRuman
 Krizhan Wesley, 31896839, git: krizhanw
 
 
-
+### DIAGRAMAS DE ATIVIDADES
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20atividades.jpeg)
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Atividades%20Pedido.jpeg)
 
 ### DIAGRAMAS DE CLASSES
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Classes%20de%20Dominio.jpeg)
 ![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20e%20Classes%20-%20DS.jpg)
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Classes.jpeg)
 
 ### DIAGRAMAS DE ESTADO
 ![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Estado.jpeg)
@@ -25,5 +29,17 @@ Krizhan Wesley, 31896839, git: krizhanw
 ### DIAGRAMA DE CASOS DE USO
 ![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Caso%20de%20Uso%20v2.jpg)
 
+### DIAGRAMAS DE SEQUENCIA
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Sequencia.jpeg)
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Sequencia%201.jpeg)
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Sequencia%202.jpeg)
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Sequencia%203.jpeg)
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Sequencia%204.jpeg)
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Diagrama%20de%20Sequencia%205.jpeg)
+
+### DIAGRAMA DE PACOTES
+
 ### WIREFRAME
 ![](https://github.com/krizhanw/ProjetoDS/blob/main/Wireframe%20DS%20II.png)
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Wireframe%20Tela%20de%20Compras.jpeg)
+![](https://github.com/krizhanw/ProjetoDS/blob/main/Wireframe%20Cadastro%20Comprador.jpeg)
